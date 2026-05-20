@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="XENITY2 — Clan ufficiale. Unisciti alla nostra community." />
+  <title>XENITY2 — Clan Ufficiale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo">
+        <span class="nav__logo-mark">X2</span>
+        <span class="nav__logo-text">XENITY2</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Apri menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Chi siamo</a></li>
+        <li><a href="#members">Membri</a></li>
+        <li><a href="#events">Eventi</a></li>
+        <li><a href="#join">Unisciti</a></li>
+        <li><a href="#contact" class="nav__cta">Contatti</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <p class="hero__badge">Clan ufficiale</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Benvenuti in</span>
+          <span class="hero__title-brand">XENITY2</span>
+        </h1>
+        <p class="hero__subtitle">
+          Una community di giocatori uniti da passione, rispetto e voglia di vincere insieme.
+          Gioca con noi, cresci con noi.
+        </p>
+        <div class="hero__actions">
+          <a href="#join" class="btn btn--primary">Unisciti al clan</a>
+          <a href="#about" class="btn btn--ghost">Scopri di più</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__value" data-count="48">0</span>
+            <span class="stat__label">Membri attivi</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value" data-count="3">0</span>
+            <span class="stat__label">Anni di storia</span>
+          </div>
+          <div class="stat">
+            <span class="stat__value" data-count="120">0</span>
+            <span class="stat__label">Vittorie</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scorri</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Chi siamo</span>
+          <h2 class="section__title">La nostra storia</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__content">
+            <p>
+              <strong>XENITY2</strong> nasce dall'idea di creare un gruppo dove ogni membro conta:
+              niente tossicità, solo squadra, strategia e divertimento.
+            </p>
+            <p>
+              Che tu giochi in ranked, in tornei o semplicemente per passare il tempo,
+              troverai persone affini pronte a supportarti.
+            </p>
+            <ul class="about__values">
+              <li>
+                <span class="about__icon">⚔️</span>
+                <div>
+                  <strong>Competitività</strong>
+                  <p>Miriamo sempre a migliorare, partita dopo partita.</p>
+                </div>
+              </li>
+              <li>
+                <span class="about__icon">🤝</span>
+                <div>
+                  <strong>Rispetto</strong>
+                  <p>Fair play e supporto reciproco sono alla base del clan.</p>
+                </div>
+              </li>
+              <li>
+                <span class="about__icon">🎯</span>
+                <div>
+                  <strong>Community</strong>
+                  <p>Eventi, voice chat e momenti condivisi oltre al gioco.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="about__card">
+            <h3>Info rapide</h3>
+            <dl>
+              <div>
+                <dt>Fondato</dt>
+                <dd>2023</dd>
+              </div>
+              <div>
+                <dt>Piattaforma</dt>
+                <dd>PC / Console</dd>
+              </div>
+              <div>
+                <dt>Lingua</dt>
+                <dd>Italiano</dd>
+              </div>
+              <div>
+                <dt>Stile</dt>
+                <dd>Casual &amp; Competitivo</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section members" id="members">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Roster</span>
+          <h2 class="section__title">Il nostro team</h2>
+          <p class="section__desc">I leader e i membri più attivi del clan. Modifica questa sezione con i nomi reali.</p>
+        </div>
+        <div class="members__grid">
+          <article class="member-card member-card--leader">
+            <div class="member-card__avatar">👑</div>
+            <h3 class="member-card__name">Leader</h3>
+            <p class="member-card__role">Fondatore &amp; Capo clan</p>
+            <span class="member-card__tag">Owner</span>
+          </article>
+          <article class="member-card">
+            <div class="member-card__avatar">🛡️</div>
+            <h3 class="member-card__name">Co-Leader</h3>
+            <p class="member-card__role">Gestione eventi</p>
+            <span class="member-card__tag">Admin</span>
+          </article>
+          <article class="member-card">
+            <div class="member-card__avatar">⚡</div>
+            <h3 class="member-card__name">Veterano</h3>
+            <p class="member-card__role">Ranked &amp; coaching</p>
+            <span class="member-card__tag">Elite</span>
+          </article>
+          <article class="member-card">
+            <div class="member-card__avatar">🔥</div>
+            <h3 class="member-card__name">Membro</h3>
+            <p class="member-card__role">Core team</p>
+            <span class="member-card__tag">Attivo</span>
+          </article>
+          <article class="member-card member-card--add">
+            <div class="member-card__avatar">+</div>
+            <h3 class="member-card__name">Sei tu?</h3>
+            <p class="member-card__role">Un posto ti aspetta</p>
+            <a href="#join" class="member-card__link">Candidati →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events" id="events">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">Calendario</span>
+          <h2 class="section__title">Eventi &amp; attività</h2>
+        </div>
+        <div class="events__list">
+          <article class="event-card">
+            <time class="event-card__date" datetime="2026-05-25">
+              <span class="event-card__day">25</span>
+              <span class="event-card__month">Mag</span>
+            </time>
+            <div class="event-card__body">
+              <h3>Serata ranked</h3>
+              <p>Sessione di gioco in squadra. Voice obbligatoria per coordinamento.</p>
+              <span class="event-card__meta">21:00 — Discord</span>
+            </div>
+          </article>
+          <article class="event-card">
+            <time class="event-card__date" datetime="2026-06-01">
+              <span class="event-card__day">01</span>
+              <span class="event-card__month">Giu</span>
+            </time>
+            <div class="event-card__body">
+              <h3>Torneo interno</h3>
+              <p>Bracket a eliminazione diretta tra i membri del clan. Premi in palio!</p>
+              <span class="event-card__meta">Weekend — TBA</span>
+            </div>
+          </article>
+          <article class="event-card">
+            <time class="event-card__date" datetime="2026-06-08">
+              <span class="event-card__day">08</span>
+              <span class="event-card__month">Giu</span>
+            </time>
+            <div class="event-card__body">
+              <h3>Community night</h3>
+              <p>Serata rilassata: mini-giochi, chiacchiere e nuove reclute.</p>
+              <span class="event-card__meta">20:00 — Discord</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section join" id="join">
+      <div class="container">
+        <div class="join__box">
+          <div class="join__content">
+            <span class="section__tag">Reclutamento</span>
+            <h2 class="section__title">Vuoi entrare in XENITY2?</h2>
+            <p>Ecco cosa cerchiamo nei nuovi membri:</p>
+            <ul class="join__requirements">
+              <li>Età minima 16 anni</li>
+              <li>Microfono funzionante per le sessioni di gruppo</li>
+              <li>Rispetto verso tutti i membri</li>
+              <li>Disponibilità almeno 2–3 volte a settimana</li>
+              <li>Voglia di giocare in squadra, non solo da solo</li>
+            </ul>
+          </div>
+          <form class="join__form" id="joinForm">
+            <h3>Modulo di candidatura</h3>
+            <p class="join__form-note">I dati non vengono inviati a un server — personalizza il form con il tuo link Discord.</p>
+            <label>
+              <span>Nickname in-game</span>
+              <input type="text" name="nickname" required placeholder="Il tuo nick" />
+            </label>
+            <label>
+              <span>Età</span>
+              <input type="number" name="age" min="16" max="99" required placeholder="18" />
+            </label>
+            <label>
+              <span>Perché vuoi unirti?</span>
+              <textarea name="message" rows="3" required placeholder="Raccontaci di te..."></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--full">Invia candidatura</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__tag">Contatti</span>
+          <h2 class="section__title">Resta in contatto</h2>
+          <p class="section__desc">Unisciti ai nostri canali e non perdere nessun aggiornamento.</p>
+        </div>
+        <div class="contact__grid">
+          <a href="#" class="contact-card" id="discordLink">
+            <span class="contact-card__icon">💬</span>
+            <h3>Discord</h3>
+            <p>Server ufficiale del clan</p>
+            <span class="contact-card__action">Unisciti →</span>
+          </a>
+          <a href="#" class="contact-card">
+            <span class="contact-card__icon">📺</span>
+            <h3>Twitch / YouTube</h3>
+            <p>Stream e highlight</p>
+            <span class="contact-card__action">Segui →</span>
+          </a>
+          <a href="#" class="contact-card">
+            <span class="contact-card__icon">📱</span>
+            <h3>Social</h3>
+            <p>Instagram, TikTok, X</p>
+            <span class="contact-card__action">Segui →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-mark">X2</span>
+        <span>XENITY2</span>
+      </div>
+      <p class="footer__copy">&copy; <span id="year"></span> XENITY2 Clan. Tutti i diritti riservati.</p>
+      <a href="#home" class="footer__top">Torna su ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
